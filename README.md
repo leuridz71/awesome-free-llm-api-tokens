@@ -1,80 +1,70 @@
-# Awesome AI 编程与 LLM API 导航
+# Awesome 免费 AI API 与免费 Token 额度导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-整理 AI 编程工具、大模型 API 聚合与 MCP 生态的中文导航。持续更新，欢迎 Star 和 PR。
+整理国内可用的 AI 大模型 API 免费额度、新用户福利与免费模型资源，帮助开发者低成本上手。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型，按量计费。
-> 支持模型厂商：OpenAI、Anthropic Claude、DeepSeek、Moonshot Kimi、Z.AI GLM、xAI Grok、MiniMax、StepFun、Xiaomi MiMo 等。
-> 人民币按量计费透明（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
-## 一、大模型 API 中转与聚合
 
-一个 Key 调用多家模型，通常同时兼容 OpenAI 与 Anthropic 协议，适合国内开发者和 AI 工具用户。
-
-| 名称 | 说明 | 链接 |
-| --- | --- | --- |
-| **Tuomi Token** | 35 个模型聚合，OpenAI 兼容 + Anthropic `/v1/messages`，按量计费，新用户送 ¥0.5 | [tuomi.club](https://tuomi.club) |
-| OpenRouter | 海外多模型聚合网关 | [openrouter.ai](https://openrouter.ai) |
-| LiteLLM | 开源自部署 LLM 网关 | [github.com/BerriAI/litellm](https://github.com/BerriAI/litellm) |
-| New API | 开源大模型网关与分发系统 | [github.com/QuantumNous/new-api](https://github.com/QuantumNous/new-api) |
-| One API | 开源 LLM 接口管理与分发 | [github.com/songquanpeng/one-api](https://github.com/songquanpeng/one-api) |
-
-> 选 API 中转时重点看：协议兼容（OpenAI / Anthropic）、计价是否透明、有没有配置教程和售后渠道、能不能先体验再充值。
-
-## 二、AI 编程 CLI
-
-| 工具 | 简介 | 链接 |
-| --- | --- | --- |
-| Claude Code | Anthropic 官方命令行 AI 编程助手 | [github.com/anthropics/claude-code](https://github.com/anthropics/claude-code) |
-| Codex CLI | OpenAI 命令行编程助手 | [github.com/openai/codex](https://github.com/openai/codex) |
-| Gemini CLI | Google 开源命令行 AI 助手 | [github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) |
-| Aider | 终端里的结对编程工具 | [github.com/Aider-AI/aider](https://github.com/Aider-AI/aider) |
-| OpenCode | 开源终端 AI 编程代理 | [github.com/sst/opencode](https://github.com/sst/opencode) |
-
-## 三、IDE 插件与编辑器
-
-| 工具 | 简介 | 链接 |
-| --- | --- | --- |
-| Cline | VS Code 开源 AI 编程助手 | [github.com/cline/cline](https://github.com/cline/cline) |
-| Roo Code | Cline 社区分支，多模式代理 | [github.com/RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code) |
-| Continue | 开源 VS Code / JetBrains 助手 | [github.com/continuedev/continue](https://github.com/continuedev/continue) |
-| Cursor | AI 优先的代码编辑器 | [cursor.com](https://cursor.com) |
-| Zed | 高性能协作编辑器，内置 AI | [github.com/zed-industries/zed](https://github.com/zed-industries/zed) |
-
-## 四、MCP 与 Agent 生态
+## 国内平台
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| MCP 官方 Servers | Model Context Protocol 官方服务器集合 | [github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
-| Awesome MCP Servers | 社区维护的 MCP 服务器大全 | [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) |
-| MCP 规范 | 协议规范文档 | [modelcontextprotocol.io](https://modelcontextprotocol.io) |
+| Tuomi Token | 新用户注册赠 ¥0.5 体验额度，一个 Key 调 35 个模型 | [tuomi.club](https://tuomi.club) |
+| 硅基流动 SiliconFlow | 国内模型 API 平台，新人活动以官网为准 | [siliconflow.cn](https://siliconflow.cn) |
+| 魔搭 ModelScope | 达摩院模型社区，提供 API 推理体验 | [www.modelscope.cn](https://www.modelscope.cn) |
+| 阿里云百炼 | 通义系列模型 API 平台，新用户有试用额度 | [bailian.console.aliyun.com](https://bailian.console.aliyun.com) |
+| 火山方舟 | 字节跳动大模型平台 | [www.volcengine.com/product/ark](https://www.volcengine.com/product/ark) |
+| 百度千帆 | 百度大模型平台 | [qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com) |
+| 智谱开放平台 | GLM 系列模型 API | [open.bigmodel.cn](https://open.bigmodel.cn) |
 
-## 五、接入 Tuomi Token（示例）
+## 海外平台
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| GitHub Models | GitHub 提供的模型免费试用 | [github.com/marketplace/models](https://github.com/marketplace/models) |
+| Google AI Studio | Gemini 免费 API 额度 | [aistudio.google.com](https://aistudio.google.com) |
+| OpenRouter | 多模型平台，含免费模型 | [openrouter.ai](https://openrouter.ai) |
+| Groq Console | 高速推理免费额度 | [console.groq.com](https://console.groq.com) |
+| Cerebras Cloud | 免费推理额度 | [cloud.cerebras.ai](https://cloud.cerebras.ai) |
+| Cloudflare Workers AI | 免费 Workers AI 额度 | [developers.cloudflare.com/workers-ai](https://developers.cloudflare.com/workers-ai/) |
+
+## 资源合集与教程
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| free-llm-api-resources | 免费 LLM API 资源合集 | [github.com/cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) |
+| awesome-free-chatgpt | 免费 ChatGPT 资源清单 | [github.com/LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) |
+| Tuomi 配置教程 | OpenAI / Anthropic 协议接入说明 | [tuomi.club/docs](https://tuomi.club/docs) |
+| awesome-chatgpt-prompts | 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+
+## 使用提示
+
+- 以上免费额度与活动以各平台官网实时显示为准，注册前先看规则。
+- 建议把不同用途的 Key 分开，别把 Key 写进公开仓库。
+- 新用户可先注册 [Tuomi Token](https://tuomi.club/register) 领 ¥0.5 体验额度，按量计费不充值也能试。
+
+## 热门关键词
+
+`免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
+
+## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-详细配置见官方教程：<https://tuomi.club/docs>
-
-## 贡献
-
-欢迎提 PR 补充工具或修正失效链接；请保持链接有效、描述一句话说清。
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
 
-## 国内热门关键词
-
-`AI 编程` `API 中转` `大模型 API` `国产大模型` `DeepSeek` `通义千问` `Kimi` `Claude Code` `OpenAI 兼容` `新用户免费额度`
-
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
