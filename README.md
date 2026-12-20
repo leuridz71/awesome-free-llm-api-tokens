@@ -73,3 +73,8 @@ export ANTHROPIC_API_KEY="sk-你的密钥"
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+## 国内热门关键词
+
+`AI 编程` `API 中转` `大模型 API` `国产大模型` `DeepSeek` `通义千问` `Kimi` `Claude Code` `OpenAI 兼容` `新用户免费额度`
+
